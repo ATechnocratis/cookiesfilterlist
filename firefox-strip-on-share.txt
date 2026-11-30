@@ -1,5 +1,5 @@
 ! Title: Firefox StripOnShare to filter list
-! Last modified: 2026-11-23 11:57 UTC
+! Last modified: 2026-11-30 13:06 UTC
 ! Expires: 10 days
 ! Homepage: https://github.com/mozilla-firefox/firefox/tree/main/toolkit/components/antitracking/StripOnShareLists
 ! Description: Auto-generated from Firefox's Copy Clean Link / Strip-on-Share lists

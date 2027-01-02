@@ -2,7 +2,7 @@
 ! I-Still-Dont-Care-About-Cookies → uBlock Origin
 ! Full Advanced Conversion
 ! Expires: 5 days
-! Generated: 2027-01-01 12:23
+! Generated: 2027-01-02 11:13
 ! =============================================
 
 ! === Generic Rules ===
